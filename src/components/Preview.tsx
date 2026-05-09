@@ -1,0 +1,1 @@
+'use client'; import { useEditorStore } from '@/store/useEditorStore'; import ReactMarkdown from 'react-markdown'; export default function Preview() { const { content } = useEditorStore(); return ( <div className="w-full h-full p-6 overflow-y-auto prose prose-slate max-w-none"> <ReactMarkdown>{content}</ReactMarkdown> </div> ); }
